@@ -9,9 +9,10 @@
   <a href="https://gravatar.com/k66ninja">🌐 Gravatar</a>
   
 </p>
-<p align="center">吃菜吧 (EatVege) - a gamed app helps keep eating veggies habbit". 
+<p align="center">吃菜吧 (EatVege) - social gamefied app helps dislike veggies less". 
   <a href="https://eatvege.app">🌐Official</a>,
-  <a href="https://github.com/EatVege">🌐GitHub</a>
+  <a href="https://apps.apple.com/tw/app/%E5%90%83%E8%8F%9C%E5%90%A7-eatvege/id6798594040">🌐App Store</a>
+  <a href="https://www.threads.com/@eatvege.app">🌐X</a>
   <a href="https://www.threads.com/@eatvege.app">🌐Threads</a>
 </p> 
 <p align="center">The first blockchain epic game "ConSSS Wars: Echoes of Chainoa". 
@@ -24,6 +25,8 @@
 
 ## 🏆 Highlights
 
+- 🥇 **The Best of Arduino** - [Hacktoberfest week 2](https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-2-side-hustle-winners-2i33)
+- 🥉 **3rd Place** - [Gamma Showdown 2026 Taipei](https://lnkd.in/p/gkpjANXV) with [EatVege](https://eatvege.app)
 - 🥈 **2nd place** — [Sui HOH Mandarin Hackathon](https://x.com/0xHOH/status/1983472825689358499) with [SuiAudit](https://github.com/SuiAuditLab/suiaudit) (smart contract auditing tool), and [📄Paper](https://doi.org/10.36227/techrxiv.177204934.48017152/v1)
 - 🥉 **3rd place** — [Sui Taipei Dev Hackathon](https://x.com/VisionM_F/status/1967287863831380271) with SuiAudit
 - 🥉 **3rd place** — StarkNet Hackathon with [StarkFair](https://github.com/k66inthesky/StarkFair/) (provably-fair lottery)
